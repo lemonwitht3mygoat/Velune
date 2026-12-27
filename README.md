@@ -1,4 +1,4 @@
-![Spolefy Banner](Velune_banner.jpeg)
+![Spolefy Banner](Velune_banner.png)
 
 # Spolefy
 
