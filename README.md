@@ -1,8 +1,6 @@
 ![Spolefy Banner](Velune_banner.png)
 
-# Spolefy
-
-![Spolefy Logo](Velune_Icon.png)
+# ~~Spolefy~~ Velune
 
 **Spotify, but better.**
 
