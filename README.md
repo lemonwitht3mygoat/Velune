@@ -1,8 +1,8 @@
-![Spolefy Banner](spolefy_banner.jpeg)
+![Spolefy Banner](Velune_Banner.jpeg)
 
 # Spolefy
 
-![Spolefy Logo](spolefy.png)
+![Spolefy Logo](Velune_icon.png)
 
 **Spotify, but better.**
 
